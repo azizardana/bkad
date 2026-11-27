@@ -41,9 +41,6 @@ Aplikasi ini menyediakan fasilitas pengelolaan surat masuk dan surat keluar, pen
 ### Surat Masuk
 ![Surat Masuk](assets/img/SuratMasuk.png)
 
-### Tambah Surat Masuk
-![Tambah Surat Masuk](assets/img/Tambahsuratmasuk.png)
-
 ### Surat Keluar
 ![Surat Keluar](assets/img/SuratKeluar.png)
 ### Cetak Laporan
