@@ -36,19 +36,18 @@ Aplikasi ini menyediakan fasilitas pengelolaan surat masuk dan surat keluar, pen
 ## 📸 Tampilan Aplikasi
 
 ### Dashboard Administrator
-![Dashboard](img/dashboard.png)
+![Dashboard](assets/img/dashboard.png)
 
 ### Surat Masuk
-![Surat Masuk](img/SuratMasuk.png)
+![Surat Masuk](assets/img/SuratMasuk.png)
 
 ### Tambah Surat Masuk
-![Tambah Surat Masuk](img/Tambahsuratmasuk.png)
+![Tambah Surat Masuk](assets/img/Tambahsuratmasuk.png)
 
 ### Surat Keluar
-![Surat Keluar](img/SuratKeluar.png)
-
+![Surat Keluar](assets/img/SuratKeluar.png)
 ### Cetak Laporan
-![Cetak Laporan](img/Cetaklaporan.png)
+![Cetak Laporan](assets/img/Cetaklaporan.png)
 
 ## 🎯 Tujuan Pengembangan
 
