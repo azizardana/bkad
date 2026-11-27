@@ -1,0 +1,382 @@
+/* === Global & Reset === */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    padding: 2rem;
+}
+/* Untuk form yang di tengah halaman (login, tambah, edit) */
+.form-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* === Halaman Login === */
+.login-page-body {
+    display: grid;
+    place-items: center;
+    min-height: 90vh;
+}
+.login-container {
+    width: 350px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.login-container h2 { text-align: center; }
+.login-container p { text-align: center; margin-top: -10px; }
+
+/* === Header (Dashboard, Kelola User) === */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+.header a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #007bff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+.header a.logout {
+    background-color: #d9534f;
+}
+
+/* === Form Umum (Tambah, Edit) === */
+.form-group {
+    margin-bottom: 1rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Penting agar padding tidak merusak layout */
+}
+.form-group input[disabled] {
+    background-color: #eee;
+}
+.form-group small {
+    color: #888;
+    font-size: 0.9rem;
+}
+.btn-submit, .login-button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-submit { background-color: #28a745; }
+.btn-submit:hover { background-color: #218838; }
+.login-button { background-color: #007bff; }
+.login-button:hover { background-color: #0056b3; }
+.btn-kembali {
+    display: inline-block;
+    margin-top: 1rem;
+    text-decoration: none;
+    color: #007bff;
+}
+
+/* === Tabel (Kelola User, Kelola Surat) === */
+.btn-tambah {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.btn-tambah:hover { background-color: #218838; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+th, td {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+th {
+    background-color: #f8f8f8;
+}
+.aksi a {
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    margin-right: 5px;
+    color: white;
+}
+.aksi .btn-edit { background-color: #ffc107; color: #333; }
+.aksi .btn-hapus { background-color: #dc3545; }
+
+/* === Notifikasi (Flash Message) === */
+.alert-sukses {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+.alert-gagal {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* === Tombol Menu Dashboard === */
+.menu {
+    margin-top: 1.5rem;
+}
+.menu a {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+.menu a:hover {
+    background-color: #0056b3;
+}
+
+/* === Statistik Dashboard === */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 1.5rem;     
+    margin-bottom: 2rem;
+}
+.stat-card {
+    flex: 1; 
+    min-width: 220px; 
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-left: 5px solid #007bff; 
+}
+.stat-card h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: #555;
+    font-weight: 600;
+}
+.stat-card p {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+.stat-card.green { border-left-color: #28a745; }
+.stat-card.orange { border-left-color: #ffc107; }
+.stat-card.red { border-left-color: #dc3545; }
+
+/* Styling untuk wadah semua kotak */
+.stats-container {
+display: flex; /* Menggunakan Flexbox untuk tata letak horizontal */
+flex-wrap: wrap; /* Memungkinkan kotak turun ke baris baru jika layar sempit (Responsif) */
+gap: 1.5rem; /* Jarak antara setiap kotak */
+margin-bottom: 2rem;
+}
+
+/* === Layout Sidebar Baru === */
+.admin-wrapper {
+    display: flex; /* Mengatur layout utama */
+}
+
+.sidebar {
+    width: 260px; /* Lebar sidebar */
+    background-color: #343a40; /* Warna gelap */
+    color: white;
+    min-height: 100vh; /* Tinggi 100% layar */
+    flex-shrink: 0; /* Mencegah sidebar menyusut */
+}
+
+.sidebar-header {
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-bottom: 1px solid #495057;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: #adb5bd; /* Warna teks abu-abu */
+    text-decoration: none;
+    border-bottom: 1px solid #495057;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-menu li a:hover {
+    background-color: #495057; /* Latar saat di-hover */
+    color: #fff; /* Teks jadi putih */
+}
+
+.sidebar-menu li a.logout {
+    background-color: #d9534f;
+    color: white;
+}
+.sidebar-menu li a.logout:hover {
+    background-color: #c9302c;
+}
+
+.main-content-wrapper {
+    flex-grow: 1; /* Mengambil sisa ruang */
+    display: flex;
+    flex-direction: column;
+}
+
+.main-header {
+    background-color: #fff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.main-header .admin-info {
+    color: #333;
+}
+
+.content-area {
+    padding: 2rem; /* Ini adalah .container lama kita */
+    background-color: #f4f4f4;
+    flex-grow: 1;
+}
+
+/* Hapus header lama kita */
+.header {
+    display: none;
+}
+
+/* === CSS untuk Sidebar Collapsible (Hilang-Muncul) === */
+
+/* 1. Style untuk Tombol Hamburger (☰) */
+.sidebar-toggle {
+    font-size: 1.5rem;
+    background-color: transparent;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    padding: 0 1rem;
+}
+.sidebar-toggle:hover {
+    color: #007bff;
+}
+
+/* 2. Style untuk Sidebar saat Tersembunyi */
+.admin-wrapper.sidebar-collapsed .sidebar {
+    margin-left: -260px; /* Tarik sidebar ke kiri sejauh lebarnya */
+}
+
+/* 3. Style untuk Sidebar (Animasi) */
+.sidebar {
+    /* ... (CSS-mu yang lama) ... */
+    width: 260px; 
+    transition: margin-left 0.3s ease; /* Tambahkan ini untuk animasi halus */
+}
+
+/* 🔧 PERBAIKAN POSISI DASHBOARD AGAR SEJAJAR DENGAN SIDEBAR */
+
+/* Pastikan wrapper utama pakai flex */
+.admin-wrapper {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Sidebar tetap di kiri dan tinggi penuh */
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Area konten utama di kanan sidebar */
+.main-content-wrapper {
+  flex: 1;
+  margin-left: 250px; /* Sesuai lebar sidebar */
+  background: #f4f4f4; /* Sesuaikan warna latar dashboard kamu */
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Supaya elemen di dalam content-area tidak menempel tepi layar */
+.content-area {
+  padding: 10px;
+}
+
+/* Biar layout tetap aman di layar kecil */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .main-content-wrapper {
+    margin-left: 0;
+  }
+}
+

@@ -1,0 +1,13 @@
+# Konfigurasi lokal
+.env
+koneksi.php
+
+# File sementara
+*.log
+*.tmp
+
+# File upload pengguna
+uploads/
+
+# Folder repository yang tidak diperlukan
+/bkad/
