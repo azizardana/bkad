@@ -33,6 +33,23 @@ Aplikasi ini menyediakan fasilitas pengelolaan surat masuk dan surat keluar, pen
 - XAMPP
 - Git & GitHub
 
+## 📸 Tampilan Aplikasi
+
+### Dashboard Administrator
+![Dashboard](img/dashboard.png)
+
+### Surat Masuk
+![Surat Masuk](img/SuratMasuk.png)
+
+### Tambah Surat Masuk
+![Tambah Surat Masuk](img/Tambahsuratmasuk.png)
+
+### Surat Keluar
+![Surat Keluar](img/SuratKeluar.png)
+
+### Cetak Laporan
+![Cetak Laporan](img/Cetaklaporan.png)
+
 ## 🎯 Tujuan Pengembangan
 
 Aplikasi ini dikembangkan untuk mendukung digitalisasi administrasi persuratan di BKAD Kabupaten Asahan. Melalui aplikasi ini, proses pengelolaan arsip surat diharapkan menjadi lebih terstruktur, mempermudah pengelolaan data surat masuk dan surat keluar, serta membantu penyusunan dan pencetakan laporan persuratan.
